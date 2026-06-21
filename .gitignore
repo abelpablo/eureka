@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+*.pdf
+slide-*.jpg
+.idea/
+.claude/
+.vscode/
+*.iml

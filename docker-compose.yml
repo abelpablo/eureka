@@ -1,0 +1,15 @@
+services:
+  eureka:
+    image: eureka:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env                    # default values — override below or with -e flags
+    # Uncomment to override any value from .env at run time:
+    # environment:
+    #   EUREKA_ARRAY_COUNT: "10"
+    #   EUREKA_ARRAY_SIZE: "30"
+    #   EUREKA_ARRAY_MIN: "0"
+    #   EUREKA_ARRAY_MAX: "500"
+    #   EUREKA_ARRAY_THREADS: "8"
